@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="index,follow">
+<title>Datenschutzerklärung – Buch-Studio</title>
+<!--
+  Öffentliche Datenschutzerklärung von Buch-Studio (statische Seite, keine Tracker, keine Cookies,
+  keine externen Schriften oder CDNs). Inhaltlich abgeleitet aus der mit der App ausgelieferten
+  datenschutz.md (Stand 11. Dezember 2026), ergänzt um Abschnitt 13 (diese Website).
+  Bei inhaltlichen Änderungen am Datenschutzverhalten der App müssen beide Dokumente gemeinsam
+  aktualisiert werden.
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fafaf9;
+    --fg: #1c1917;
+    --muted: #57534e;
+    --accent: #92400e;
+    --border: #e7e5e4;
+    --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #18181b;
+      --fg: #e4e4e7;
+      --muted: #a1a1aa;
+      --accent: #fbbf24;
+      --border: #3f3f46;
+      --card: #27272a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    font-size: 1rem;
+  }
+  main {
+    max-width: 46rem;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.6rem;
+    line-height: 1.3;
+    margin: 0 0 0.25rem;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 2.25rem 0 0.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1rem;
+    margin: 1.5rem 0 0.25rem;
+  }
+  p { margin: 0.5rem 0; }
+  ul { margin: 0.5rem 0; padding-left: 1.5rem; }
+  li { margin: 0.3rem 0; }
+  a { color: var(--accent); }
+  .stand { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+  .verantwortlicher {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    margin: 0.75rem 0;
+  }
+  .verantwortlicher p { margin: 0.15rem 0; }
+  .hinweis {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    margin: 0.75rem 0;
+  }
+  code {
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
+    padding: 0.05em 0.3em;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Datenschutzerklärung für Buch-Studio</h1>
+  <p class="stand">Stand: 11. Dezember 2026</p>
+
+  <h2>1. Verantwortlicher</h2>
+  <p>Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang mit Buch-Studio ist:</p>
+  <div class="verantwortlicher">
+    <p><strong>Daniel Brunner</strong></p>
+    <p>Caspar-Neumann-Straße 4B</p>
+    <p>98634 Wasungen</p>
+    <p>Deutschland</p>
+    <p>E-Mail: <a href="mailto:db.brunner373@gmail.com">db.brunner373@gmail.com</a></p>
+  </div>
+
+  <h2>2. Grundsatz: lokale Speicherung (Offline-First)</h2>
+  <p>Buch-Studio ist eine Offline-Schreibsoftware. Es gibt kein Benutzerkonto, keine eigene Cloud, keine Werbung und keine Analyse-, Tracking- oder Telemetriefunktion.</p>
+  <p>Deine Manuskripte und Notizen werden nicht an den Anbieter übertragen. Die Rechtschreibprüfung arbeitet vollständig lokal mit einem mitgelieferten Offline-Wörterbuch; es werden keine Texte zur Rechtschreibprüfung übertragen und keine Wörterbuchdateien aus dem Internet nachgeladen (externe Wörterbuch-Downloads sind in der App technisch blockiert).</p>
+
+  <h2>3. Daten auf deinem Rechner</h2>
+  <p>Die folgenden Daten werden ausschließlich lokal auf deinem Rechner gespeichert:</p>
+  <ul>
+    <li><strong>Buchprojekte:</strong> Texte, Kapitel, Szenen, Notizen, Schreibziele und Projekteinstellungen in dem Ordner, den du beim Anlegen oder Öffnen des Projekts auswählst.</li>
+    <li><strong>Projektbezogene Zusatzdateien:</strong> Projekt-Bibel, Codex, Cover-Zuordnung, importierte Bild-/Coverdateien und Recherche-Dateien im Projektordner beziehungsweise dessen Unterordnern.</li>
+    <li><strong>Lektoratsberichte:</strong> Ergebnisse des Cheflektorats und die zugehörige Reinfassung als Markdown-Dateien im Unterordner <code>lektorat</code> des jeweiligen Projektordners.</li>
+    <li><strong>Sicherungskopien und Textstände:</strong> automatische und manuelle Backups im Unterordner <code>backups</code> des jeweiligen Projektordners sowie vom Nutzer ausgelöste Szenen-Schnappschüsse. Wenn eine Hauptdatei beschädigt ist, kann Buch-Studio sie aus einer gültigen Sicherungskopie wiederherstellen; die beschädigte Datei wird dabei zusätzlich als <code>.corrupt</code>-Datei aufbewahrt.</li>
+    <li><strong>App-Einstellungen:</strong> Hell-/Dunkelmodus sowie die Liste zuletzt geöffneter Projekte mit Titel, Dateipfad und Zeitpunkt des letzten Öffnens.</li>
+    <li><strong>Diagnose-Protokolle:</strong> technische Ereignisse und Fehlermeldungen im lokalen Benutzerordner der App, unter Windows in der Regel unter <code>%APPDATA%\Buch-Studio\logs</code>. Sie werden nicht automatisch übertragen.</li>
+    <li><strong>Feedback- und Absturzberichte:</strong> siehe Abschnitt 6.</li>
+  </ul>
+  <p>Die Daten in den Projektordnern kannst du jederzeit selbst lesen, kopieren, verschieben oder löschen. Die App-Einstellungen und Protokolle kannst du durch Löschen des genannten Benutzerordners entfernen.</p>
+
+  <h2>3a. KI-Funktionen ohne Cloud-Anbindung (EMPEHO, Spracherkennung, Sprachausgabe)</h2>
+  <p>Die mitgelieferten KI-Funktionen arbeiten auf deinem Rechner. Buch-Studio selbst verwendet keine KI-Cloud-Schnittstelle und überträgt keine Sprach- oder Manuskriptinhalte an den Anbieter. Ein optional konfigurierbarer HTTP-Endpunkt der lokalen KI-Schnittstelle ist technisch auf Loopback-Adressen (<code>127.0.0.1</code>, <code>localhost</code> oder <code>::1</code>) beschränkt. Wenn du selbst zusätzliche Software oder Modelle konfigurierst, gelten deren eigene Datenverarbeitung und Dokumentation.</p>
+  <ul>
+    <li><strong>Mikrofonzugriff:</strong> Das Mikrofon wird ausschließlich nach deiner ausdrücklichen Aktion (Start der Aufnahme) geöffnet und nach Ende der Aufnahme wieder geschlossen. Es gibt keine Hintergrundaufzeichnung.</li>
+    <li><strong>Spracherkennung (faster-whisper):</strong> Die aufgenommene Sprache wird lokal verarbeitet und unmittelbar nach der Umwandlung in Text verworfen. Es werden keine Audiodateien dauerhaft gespeichert und keine Audiodaten übertragen.</li>
+    <li><strong>Sprachausgabe (TTS):</strong> Die Umwandlung von Text in Sprache erfolgt vollständig lokal über die auf dem System installierten Windows-Systemstimmen. Der vorgelesene Text verlässt den Rechner nicht.</li>
+    <li><strong>Sprachsteuerung:</strong> Gesprochene Befehle und Diktate werden nach der lokalen Umwandlung in Text ausschließlich auf dem Gerät ausgewertet (regelbasiert, ohne Cloud-Dienst). Es werden weder die Äußerungen noch die erkannten Befehle übertragen oder dauerhaft protokolliert.</li>
+    <li><strong>Gelernte Buchbegriffe:</strong> Begriffe, die du der Rechtschreibprüfung hinzufügst oder die aus der Manuskriptanalyse stammen, werden in einer lokalen Datenbank im Benutzerdatenordner gespeichert und dienen ausschließlich der Verbesserung von Rechtschreibprüfung und Spracherkennung auf diesem Rechner.</li>
+    <li><strong>Manuskriptanalyse (EMPEHO) und Cheflektorat:</strong> Der Manuskripttext wird nur auf deine Anfrage und ausschließlich lokal verarbeitet. Ohne konfiguriertes lokales Sprachmodell erzeugt Buch-Studio eine regelbasierte Vorprüfung. Berichte werden nur als Dateien im Projektordner gespeichert.</li>
+    <li><strong>Modelle und Pakete:</strong> Die optionalen KI-Pakete werden nur auf deinen ausdrücklichen Klick aus dem Internet heruntergeladen und danach lokal gehalten. Bei diesem Download werden Verbindungsdaten durch die jeweiligen Download-Dienste (z. B. Python Package Index, HuggingFace) verarbeitet; nach der Installation erfolgt die Nutzung vollständig offline.</li>
+  </ul>
+
+  <h2>4. Programm-Updates</h2>
+  <p>Es ist kein eigener Update-Server konfiguriert. Die App baut daher keine eigene Update-Verbindung auf. Aktualisierungen werden ausschließlich über die jeweilige Vertriebsplattform (z. B. Microsoft Store) ausgeliefert.</p>
+  <p>Für den Fall, dass künftig ein Update-Server für die Direktversion betrieben wird, würden für die Verbindung nur die technisch notwendigen Verbindungsdaten verarbeitet (IP-Adresse, Datum und Uhrzeit des Abrufs, angefragte Update-Datei). Buchinhalte, Projekte und Dateipfade werden nicht übertragen. Der Download eines Updates beginnt auch dann erst nach ausdrücklichem Klick.</p>
+  <p>Rechtsgrundlage bei künftigem Betrieb: Art. 6 Abs. 1 lit. b DSGVO, soweit Updates zur Vertragserfüllung beziehungsweise zur Erfüllung der gesetzlichen Aktualisierungspflicht für digitale Produkte erforderlich sind, sowie Art. 6 Abs. 1 lit. f DSGVO für das berechtigte Interesse an einer sicheren und funktionsfähigen Software.</p>
+
+  <h2>5. Microsoft Store und andere Vertriebsplattformen</h2>
+  <p>Wenn du Buch-Studio über den Microsoft Store oder eine andere Plattform installierst, erfolgen Kaufabwicklung, Download und Programm-Updates über die jeweilige Plattform in deren eigener Verantwortung. Diese Versionen stellen keine eigene Verbindung zu einem Update-Server des Anbieters her.</p>
+  <p>Für die Verarbeitung durch die Plattformen gelten deren Datenschutzhinweise, für Microsoft insbesondere die <a href="https://privacy.microsoft.com/de-de/privacystatement" rel="noopener">Microsoft-Datenschutzerklärung</a>.</p>
+
+  <h2>6. Feedback- und Absturzberichte (freiwillig)</h2>
+  <p>Buch-Studio enthält eine Feedback-Funktion, mit der du Fehler und Funktionswünsche melden kannst. <strong>Derzeit ist kein Übertragungs-Endpunkt konfiguriert; in diesem Zustand wird nichts übertragen und alles verbleibt ausschließlich lokal auf deinem Rechner.</strong></p>
+
+  <h3>6.1 Von dir ausgelöste Feedback-Berichte</h3>
+  <p>Ein Feedback-Bericht wird nur erzeugt, wenn du im Feedback-Dialog ausdrücklich auf „Bericht absenden" klickst. Er enthält ausschließlich:</p>
+  <ul>
+    <li>die von dir gewählte Kategorie (Fehler/Feedback oder Feature-Wunsch),</li>
+    <li>den von dir eingetragenen Titel und die Beschreibung,</li>
+    <li>freiwillig: deine Reproduktionsschritte und eine E-Mail-Adresse für Rückfragen,</li>
+    <li>technische Systeminformationen: Programmversion, Betriebssystem und -version, Prozessorarchitektur, CPU-Modell, Arbeitsspeichergröße, Electron-Version und Zeitstempel.</li>
+  </ul>
+  <p><strong>Buchinhalte, Manuskripttexte, Dateipfade deiner Projekte und Notizen werden niemals übermittelt.</strong></p>
+  <p>Jeder Bericht wird vor einem etwaigen Versand zuerst lokal im Ordner <code>crash_reports</code> im Benutzerordner der App gespeichert. Du kannst diese reinen Textdateien jederzeit selbst einsehen und löschen.</p>
+
+  <h3>6.2 Nachsendung nicht übertragener Feedback-Berichte</h3>
+  <p>Kann ein von dir abgesendeter Feedback-Bericht nicht übertragen werden, bleibt er lokal gespeichert und wird beim nächsten Programmstart automatisch erneut übertragen, sobald ein Endpunkt erreichbar ist. Da du den Bericht ausdrücklich abgesendet hast, liegt deine Einwilligung für diesen Bericht bereits vor. Du kannst die Nachsendung verhindern, indem du die betreffende Datei im Ordner <code>crash_reports</code> löschst.</p>
+
+  <h3>6.3 Absturzberichte – niemals automatische Übertragung</h3>
+  <p>Bei einem unbehandelten Programmfehler schreibt Buch-Studio automatisch einen lokalen Absturzbericht. Er enthält die Fehlermeldung, den technischen Ablauf des Fehlers, die Systeminformationen aus Abschnitt 6.1 sowie die letzten Zeilen des lokalen Diagnose-Protokolls, wobei Pfadangaben zum Benutzerordner maskiert werden.</p>
+  <p><strong>Absturzberichte werden niemals automatisch übertragen</strong> – weder sofort noch beim Programmstart. Eine Übertragung erfolgt ausschließlich, wenn du im Feedback-Dialog ausdrücklich auf „Absturzberichte übermitteln" klickst.</p>
+
+  <h3>6.4 Übertragungsweg und Empfänger bei künftiger Aktivierung</h3>
+  <p>Sofern künftig ein Endpunkt konfiguriert wird, werden Berichte per HTTPS an einen Relay-Dienst übertragen, der sie als E-Mail an den Anbieter weiterleitet. Der konkrete Dienstleister wird vor Aktivierung an dieser Stelle ergänzt. Empfänger der Berichte ist der Verantwortliche (<a href="mailto:db.brunner373@gmail.com">db.brunner373@gmail.com</a>, E-Mail-Dienstleister: Google Ireland Limited bzw. Google LLC, USA).</p>
+  <ul>
+    <li><strong>Zweck:</strong> Fehleranalyse, Verbesserung der Software, Beantwortung von Rückfragen.</li>
+    <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch ausdrückliches Absenden). Die Einwilligung ist freiwillig; die App ist ohne Übermittlung voll nutzbar.</li>
+    <li><strong>Speicherdauer:</strong> Berichte werden nach Bearbeitung gelöscht, spätestens nach 12 Monaten, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Lokale Berichtsdateien verbleiben auf deinem Rechner, bis du sie löschst.</li>
+  </ul>
+
+  <h2>7. Kontaktaufnahme per E-Mail</h2>
+  <p>Wenn du den Anbieter per E-Mail kontaktierst (z. B. um einen Feedback-Bericht oder eine Supportanfrage manuell zu senden), verarbeitet der Anbieter die von dir übermittelten Daten, insbesondere E-Mail-Adresse, Name und Inhalt deiner Nachricht.</p>
+  <ul>
+    <li><strong>Zweck:</strong> Beantwortung deiner Anfrage, Fehleranalyse und technischer Support.</li>
+    <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO bei vertragsbezogenen Anfragen, im Übrigen Art. 6 Abs. 1 lit. f DSGVO mit dem berechtigten Interesse an der Beantwortung von Anfragen und Verbesserung der Software.</li>
+    <li><strong>Speicherdauer:</strong> bis die Anfrage erledigt ist, darüber hinaus nur bei gesetzlichen Aufbewahrungspflichten oder soweit die Daten zur Durchsetzung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt werden.</li>
+    <li><strong>E-Mail-Dienstleister:</strong> Google Ireland Limited bzw. Google LLC (Gmail); dabei kann eine Übertragung in die USA stattfinden (EU-US Data Privacy Framework).</li>
+  </ul>
+
+  <h2>8. Kauf über Verkaufsplattformen</h2>
+  <p>Beim Kauf über den Microsoft Store oder eine andere Verkaufsplattform verarbeitet die jeweilige Plattform Kauf-, Zahlungs- und gegebenenfalls Rechnungsdaten in eigener Verantwortung. Es gelten die Datenschutzhinweise und Vertragsbedingungen der Plattform. Der Anbieter erhält von der Plattform nur die Daten, die für Abrechnung, gesetzliche Pflichten und – soweit jeweils erforderlich – Supportzwecke bereitgestellt werden.</p>
+
+  <h2>9. Empfänger und Drittlandübertragungen</h2>
+  <p>Buch-Studio selbst überträgt keine Buchinhalte an Empfänger außerhalb deines Rechners. Personenbezogene Daten können dennoch entstehen und übertragen werden, wenn du dich per E-Mail an den Support wendest, künftig einen Feedback-Bericht absendest oder die Software über eine Verkaufsplattform kaufst. Die eingesetzten Dienstleister sind:</p>
+  <ul>
+    <li><strong>E-Mail:</strong> Google Ireland Limited / Google LLC, USA (EU-US Data Privacy Framework)</li>
+    <li><strong>Feedback-Relay:</strong> derzeit nicht vorhanden (kein Endpunkt konfiguriert)</li>
+    <li><strong>Update-Hoster:</strong> derzeit nicht vorhanden</li>
+  </ul>
+
+  <h2>10. Deine Rechte</h2>
+  <p>Du hast nach Maßgabe der gesetzlichen Voraussetzungen insbesondere das Recht auf:</p>
+  <ul>
+    <li>Auskunft über deine personenbezogenen Daten (Art. 15 DSGVO),</li>
+    <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO),</li>
+    <li>Löschung (Art. 17 DSGVO),</li>
+    <li>Einschränkung der Verarbeitung (Art. 18 DSGVO),</li>
+    <li>Datenübertragbarkeit (Art. 20 DSGVO),</li>
+    <li>Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO),</li>
+    <li>Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO). Bereits lokal gespeicherte Berichtsdateien kannst du zusätzlich jederzeit selbst löschen.</li>
+  </ul>
+  <p>Zur Ausübung deiner Rechte genügt eine formlose Nachricht an: <a href="mailto:db.brunner373@gmail.com">db.brunner373@gmail.com</a></p>
+
+  <h2>11. Beschwerderecht</h2>
+  <p>Du hast das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Zuständig ist insbesondere die Aufsichtsbehörde deines gewöhnlichen Aufenthaltsorts, deines Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes.</p>
+
+  <h2>12. Diese Website</h2>
+  <p>Diese Datenschutzerklärung wird als statische Seite über GitHub Pages bereitgestellt, einem Dienst der GitHub, Inc. (USA, EU-US Data Privacy Framework). Die Seite selbst verwendet keine Cookies, kein Tracking, keine Analyse-Werkzeuge, keine externen Schriftarten und keine eingebetteten Inhalte von Drittanbietern.</p>
+  <p>Beim reinen Abruf dieser Seite verarbeitet GitHub als technischer Hoster die Verbindungsdaten (insbesondere deine IP-Adresse) in Server-Protokollen, um die Seite auszuliefern und Missbrauch abzuwehren. Details dazu stehen in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+
+  <div class="hinweis">
+    <p><strong>Hinweis:</strong> Diese Datenschutzerklärung wurde anhand des tatsächlich implementierten Programmverhaltens der aktuellen Programmversion erstellt. Sie ersetzt keine Rechtsberatung.</p>
+  </div>
+
+  <footer>
+    <p>Buch-Studio – Offline-Schreibsoftware · Verantwortlicher: Daniel Brunner, Wasungen · <a href="mailto:db.brunner373@gmail.com">db.brunner373@gmail.com</a></p>
+  </footer>
+</main>
+</body>
+</html>
