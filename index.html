@@ -9,7 +9,7 @@
 <!--
   Öffentliche Datenschutzerklärung von Skription-Studio (statische Seite, keine Tracker, keine Cookies,
   keine externen Schriften oder CDNs). Inhaltlich abgeleitet aus der mit der App ausgelieferten
-  datenschutz.md (Stand 11. Dezember 2026), ergänzt um Abschnitt 13 (diese Website).
+  datenschutz.md (Stand 20. Dezember 2026), ergänzt um Abschnitt 13 (diese Website).
   Bei inhaltlichen Änderungen am Datenschutzverhalten der App müssen beide Dokumente gemeinsam
   aktualisiert werden.
 -->
@@ -103,7 +103,7 @@
 <body>
 <main>
   <h1>Datenschutzerklärung für Skription-Studio</h1>
-  <p class="stand">Stand: 11. Dezember 2026</p>
+  <p class="stand">Stand: 20. Dezember 2026</p>
 
   <h2>1. Verantwortlicher</h2>
   <p>Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang mit Skription-Studio ist:</p>
@@ -116,7 +116,7 @@
   </div>
 
   <h2>2. Grundsatz: lokale Speicherung (Offline-First)</h2>
-  <p>Skription-Studio ist eine Offline-Schreibsoftware. Es gibt kein Benutzerkonto, keine eigene Cloud, keine Werbung und keine Analyse-, Tracking- oder Telemetriefunktion.</p>
+  <p>Skription-Studio ist eine Offline-Schreibsoftware. Es gibt kein erforderliches Benutzerkonto, keine eigene Cloud, keine Werbung und keine Analyse-, Tracking- oder Telemetriefunktion. Die App funktioniert vollständig ohne Konto; eine freiwillige Verknüpfung mit der Webplattform skription-studio.de ist möglich, aber niemals Voraussetzung (siehe Abschnitt 3b).</p>
   <p>Deine Manuskripte und Notizen werden nicht an den Anbieter übertragen. Die Rechtschreibprüfung arbeitet vollständig lokal mit einem mitgelieferten Offline-Wörterbuch; es werden keine Texte zur Rechtschreibprüfung übertragen und keine Wörterbuchdateien aus dem Internet nachgeladen (externe Wörterbuch-Downloads sind in der App technisch blockiert).</p>
 
   <h2>3. Daten auf deinem Rechner</h2>
@@ -142,6 +142,18 @@
     <li><strong>Gelernte Buchbegriffe:</strong> Begriffe, die du der Rechtschreibprüfung hinzufügst oder die aus der Manuskriptanalyse stammen, werden in einer lokalen Datenbank im Benutzerdatenordner gespeichert und dienen ausschließlich der Verbesserung von Rechtschreibprüfung und Spracherkennung auf diesem Rechner.</li>
     <li><strong>Manuskriptanalyse (EMPEHO) und Cheflektorat:</strong> Der Manuskripttext wird nur auf deine Anfrage und ausschließlich lokal verarbeitet. Ohne konfiguriertes lokales Sprachmodell erzeugt Skription-Studio eine regelbasierte Vorprüfung. Berichte werden nur als Dateien im Projektordner gespeichert.</li>
     <li><strong>Modelle und Pakete:</strong> Die optionalen KI-Pakete werden nur auf deinen ausdrücklichen Klick aus dem Internet heruntergeladen und danach lokal gehalten. Bei diesem Download werden Verbindungsdaten durch die jeweiligen Download-Dienste (z. B. Python Package Index, HuggingFace) verarbeitet; nach der Installation erfolgt die Nutzung vollständig offline.</li>
+  </ul>
+
+    <h2>3b. Freiwillige Konto-Verknüpfung (Skription-Webplattform)</h2>
+  <p>Skription-Studio kann auf deinen ausdrücklichen Wunsch mit einem Konto auf der Webplattform skription-studio.de verknüpft werden. Die Verknüpfung ist freiwillig und jederzeit in den Einstellungen löschbar; die App funktioniert vollständig ohne sie.</p>
+  <ul>
+    <li><strong>Anmeldung über Microsoft oder Google (OAuth 2.0 mit PKCE):</strong> Die Anmeldung erfolgt im Systembrowser direkt auf den Seiten des jeweiligen Anmeldedienstes. Skription-Studio sieht und speichert dein Passwort niemals. Für die Verarbeitung bei der Anmeldung gelten die Datenschutzhinweise von Microsoft beziehungsweise Google.</li>
+    <li><strong>Übertragene und gespeicherte Daten:</strong> Bei der Verknüpfung tauscht die App mit dem Server von skription-studio.de die technisch notwendigen Anmeldedaten aus (Autorisierungscode, einmalige Anmelde-Tokens). Auf deinem Rechner werden die Konto-Kennung, gegebenenfalls deine E-Mail-Adresse und ein Erneuerungs-Token ausschließlich verschlüsselt im Windows-Benutzerkontext (DPAPI/safeStorage) abgelegt — niemals im Klartext.</li>
+    <li><strong>Eingebetteter Web-Bereich:</strong> Wenn du den Web-Bereich öffnest, lädt die App Seiten von skription-studio.de und meldet dich über einen kurzlebigen Einmal-Token automatisch an. Der Einmal-Token wird nach erster Nutzung ungültig und nicht dauerhaft gespeichert. Für die Inhalte und Datenverarbeitung auf der Plattform gilt deren eigene Datenschutzerklärung.</li>
+    <li><strong>Verbindungsdaten:</strong> Beim Aufbau der Verbindung zu skription-studio.de werden die technisch notwendigen Verbindungsdaten (insbesondere IP-Adresse, Zeitpunkt) verarbeitet.</li>
+    <li><strong>Manuskripte:</strong> Es werden niemals Buchinhalte, Manuskripte oder Projektdateien an die Plattform übertragen.</li>
+    <li><strong>Trennen der Verknüpfung:</strong> Beim Trennen in den Einstellungen werden die lokalen Tokens verbindlich gelöscht. Die Löschung des Kontos auf der Plattform selbst erfolgt über die Plattform.</li>
+    <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch deine ausdrückliche Verknüpfung) sowie Art. 6 Abs. 1 lit. b DSGVO, soweit die Verarbeitung zur Erbringung des gewünschten Verknüpfungsdienstes erforderlich ist. Widerruf beziehungsweise Ende der Verarbeitung jederzeit durch Trennen der Verknüpfung.</li>
   </ul>
 
   <h2>4. Programm-Updates</h2>
