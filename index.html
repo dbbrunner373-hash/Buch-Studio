@@ -9,49 +9,106 @@
 <!--
   Öffentliche Datenschutzerklärung von Skription-Studio (statische Seite, keine Tracker, keine Cookies,
   keine externen Schriften oder CDNs). Inhaltlich abgeleitet aus der mit der App ausgelieferten
-  datenschutz.md (Stand 21. Dezember 2026), ergänzt um Abschnitt 12 (diese Website).
+  datenschutz.md (Stand 25. Dezember 2026), ergänzt um Abschnitt 12 (diese Website).
   Bei inhaltlichen Änderungen am Datenschutzverhalten der App müssen beide Dokumente gemeinsam
   aktualisiert werden.
 -->
 <style>
   :root {
     color-scheme: light dark;
-    --bg: #fafaf9; --fg: #1c1917; --muted: #57534e;
-    --accent: #92400e; --border: #e7e5e4; --card: #ffffff;
+    --bg: #fafaf9;
+    --fg: #1c1917;
+    --muted: #57534e;
+    --accent: #92400e;
+    --border: #e7e5e4;
+    --card: #ffffff;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #1c1917; --fg: #fafaf9; --muted: #a8a29e; --accent: #fbbf24; --border: #44403c; --card: #292524; }
+    :root {
+      --bg: #18181b;
+      --fg: #e4e4e7;
+      --muted: #a1a1aa;
+      --accent: #fbbf24;
+      --border: #3f3f46;
+      --card: #27272a;
+    }
   }
   * { box-sizing: border-box; }
-  body { margin: 0; padding: 2rem 1rem; background: var(--bg); color: var(--fg);
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.65; }
-  main { max-width: 46rem; margin: 0 auto; background: var(--card); border: 1px solid var(--border);
-    border-radius: 12px; padding: 2.5rem; }
-  h1 { font-size: 1.6rem; margin: 0 0 .25rem; }
-  h2 { font-size: 1.2rem; margin: 2rem 0 .6rem; color: var(--accent); }
-  h3 { font-size: 1.05rem; margin: 1.4rem 0 .4rem; }
-  p { margin: .6rem 0; }
-  ul { margin: .6rem 0; padding-left: 1.4rem; }
-  li { margin: .3rem 0; }
-  code { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: .05rem .3rem; font-size: .9em; }
+  body {
+    margin: 0;
+    padding: 2rem 1rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    font-size: 1rem;
+  }
+  main {
+    max-width: 46rem;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.6rem;
+    line-height: 1.3;
+    margin: 0 0 0.25rem;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 2.25rem 0 0.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1rem;
+    margin: 1.5rem 0 0.25rem;
+  }
+  p { margin: 0.5rem 0; }
+  ul { margin: 0.5rem 0; padding-left: 1.5rem; }
+  li { margin: 0.3rem 0; }
   a { color: var(--accent); }
-  .stand { color: var(--muted); font-size: .9rem; margin-top: 0; }
-  @media (max-width: 40rem) { main { padding: 1.25rem; } }
+  .stand { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+  .verantwortlicher {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    margin: 0.75rem 0;
+  }
+  .verantwortlicher p { margin: 0.15rem 0; }
+  .hinweis {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    margin: 0.75rem 0;
+  }
+  code {
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
+    padding: 0.05em 0.3em;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
 </style>
 </head>
 <body>
 <main>
   <h1>Datenschutzerklärung für Skription-Studio</h1>
-  <p class="stand">Stand: 21. Dezember 2026</p>
+  <p>Stand: 25. Dezember 2026</p>
   <h2>1. Verantwortlicher</h2>
   <p>Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang mit Skription-Studio ist:</p>
-  <p>Daniel Brunner<br>
-Caspar-Neumann-Straße 4B<br>
-98634 Wasungen<br>
-Deutschland<br>
-E-Mail: db.brunner373@gmail.com</p>
+  <p>Daniel Brunner Caspar-Neumann-Straße 4B 98634 Wasungen Deutschland E-Mail: skription-studio@outlook.de</p>
   <h2>2. Grundsatz: lokale Speicherung</h2>
-  <p>Skription-Studio ist eine Offline-Schreibsoftware. Es gibt kein erforderliches Benutzerkonto, keine eigene Cloud, keine Werbung und keine Analyse-, Tracking- oder Telemetriefunktion. Die App funktioniert vollständig ohne Konto; eine freiwillige Verknüpfung mit der Webplattform skription-studio.de ist möglich, aber niemals Voraussetzung (siehe Abschnitt 3b).</p>
+  <p>Skription-Studio ist eine Offline-Schreibsoftware. Es gibt kein erforderliches Benutzerkonto, keine eigene Cloud, keine Werbung und grundsätzlich keine Analyse-, Tracking- oder Telemetriefunktion. Einzige Ausnahmen sind die freiwillige, standardmäßig ausgeschaltete Verbesserungs-Statistik (Abschnitt 6a) sowie die ausschließlich auf deine ausdrückliche Aktion hin erfolgende Übermittlung von Feedback- und Absturzberichten (Abschnitt 6). Die App funktioniert vollständig ohne Konto; eine freiwillige Verknüpfung mit der Webplattform skription-studio.de ist möglich, aber niemals Voraussetzung (siehe Abschnitt 3b).</p>
   <p>Deine Manuskripte und Notizen werden nicht an den Anbieter übertragen. Die Rechtschreibprüfung arbeitet vollständig lokal mit einem mitgelieferten Offline-Wörterbuch; es werden keine Texte zur Rechtschreibprüfung übertragen und keine Wörterbuchdateien aus dem Internet nachgeladen (externe Wörterbuch-Downloads sind in der App technisch blockiert).</p>
   <h2>3. Daten auf deinem Rechner</h2>
   <p>Die folgenden Daten werden ausschließlich lokal auf deinem Rechner gespeichert:</p>
@@ -71,12 +128,12 @@ E-Mail: db.brunner373@gmail.com</p>
   <li><strong>Mikrofonzugriff:</strong> Das Mikrofon wird ausschließlich nach deiner ausdrücklichen Aktion (Start der Aufnahme im Diktat-/KI-Dialog) geöffnet und nach Ende der Aufnahme wieder geschlossen. Bei ausdrücklich aktiviertem Dauergespräch bleibt die Aufnahme nur so lange aktiv, bis du sie beendest; es gibt keine heimliche Hintergrundaufzeichnung.</li>
   <li><strong>Spracherkennung (faster-whisper):</strong> Die aufgenommene Sprache wird lokal verarbeitet und unmittelbar nach der Umwandlung in Text verworfen. Es werden keine Audiodateien dauerhaft gespeichert und keine Audiodaten übertragen.</li>
   <li><strong>Sprachausgabe (TTS):</strong> Die Umwandlung von Text in Sprache erfolgt vollständig lokal über die auf dem System installierten Windows-Systemstimmen (SAPI). Der vorgelesene Text verlässt den Rechner nicht.</li>
-  <li><strong>Sprachsteuerung:</strong> Gesprochene Befehle (z. B. „Speichern&quot;, „Vorschau&quot;, „Neue Seite Kapitel …&quot;) und Diktate werden nach der lokalen Umwandlung in Text ausschließlich auf dem Gerät ausgewertet (regelbasiert, ohne Cloud-Dienst). Es werden weder die Äußerungen noch die erkannten Befehle übertragen oder dauerhaft protokolliert.</li>
+  <li><strong>Sprachsteuerung:</strong> Gesprochene Befehle (z. B. „Speichern", „Vorschau", „Neue Seite Kapitel …") und Diktate werden nach der lokalen Umwandlung in Text ausschließlich auf dem Gerät ausgewertet (regelbasiert, ohne Cloud-Dienst). Es werden weder die Äußerungen noch die erkannten Befehle übertragen oder dauerhaft protokolliert.</li>
   <li><strong>Gelernte Buchbegriffe:</strong> Begriffe, die du der Rechtschreibprüfung hinzufügst oder die aus der Manuskriptanalyse stammen (z. B. Figuren- und Ortsnamen), werden in einer lokalen SQLite-Datenbank im Benutzerdatenordner gespeichert und dienen ausschließlich der Verbesserung von Rechtschreibprüfung und Spracherkennung auf diesem Rechner.</li>
   <li><strong>Manuskriptanalyse (EMPEHO):</strong> Wenn du die Analyse oder Buchfragen-Funktion aufrufst, wird der Manuskripttext lokal von der Python-Komponente verarbeitet. Es erfolgt keine Übertragung an externe Dienste; es werden keine KI-Cloud-Schnittstellen verwendet.</li>
   <li><strong>Local-AI-Bridge und KI-Kontextmenü:</strong> Markierte Textpassagen werden nur auf deine Anfrage an den im Projekt konfigurierten Provider übergeben. Der Standard ist ein regelbasierter, offline arbeitender Mock-Provider. Ein HTTP-Provider darf nur Loopback-Adressen ansprechen; ein CLI-Provider wird als lokaler Prozess auf deinem Rechner gestartet. Die Konfiguration liegt in <code>ai_config.json</code> im Projektordner.</li>
   <li><strong>Cheflektorat &amp; Verkaufsprüfung:</strong> Beim Cheflektorat wird das gesamte Manuskript auf deine Anfrage an denselben lokalen Providermechanismus übergeben. Ohne konfiguriertes lokales Sprachmodell erzeugt Skription-Studio eine regelbasierte Vorprüfung. Berichte und Reinfassungen werden ausschließlich als Markdown-Dateien im Unterordner <code>lektorat</code> des Projektordners gespeichert.</li>
-  <li><strong>Modelle und Pakete:</strong> Die optionalen KI-Pakete (Sprachmodelle und Python-Bibliotheken) werden nur auf deinen ausdrücklichen Klick über das Menü „Hilfe → Pakete &amp; Downloads&quot; aus dem Internet heruntergeladen und danach lokal im Benutzer-Cache gehalten. Bei diesem Download werden Verbindungsdaten durch die jeweiligen Download-Dienste (z. B. Python Package Index/HuggingFace) verarbeitet; nach der Installation erfolgt die Nutzung vollständig offline.</li>
+  <li><strong>Modelle und Pakete:</strong> Die optionalen KI-Pakete (Sprachmodelle und Python-Bibliotheken) werden nur auf deinen ausdrücklichen Klick über das Menü „Hilfe → Pakete &amp; Downloads" aus dem Internet heruntergeladen und danach lokal im Benutzer-Cache gehalten. Bei diesem Download werden Verbindungsdaten durch die jeweiligen Download-Dienste (z. B. Python Package Index/HuggingFace) verarbeitet; nach der Installation erfolgt die Nutzung vollständig offline.</li>
   </ul>
   <h2>3b. Freiwillige Konto-Verknüpfung (Skription-Webplattform)</h2>
   <p>Skription-Studio kann auf deinen ausdrücklichen Wunsch mit einem Konto auf der Webplattform skription-studio.de verknüpft werden. Die Verknüpfung ist freiwillig und jederzeit in den Einstellungen löschbar; die App funktioniert vollständig ohne sie.</p>
@@ -91,7 +148,7 @@ E-Mail: db.brunner373@gmail.com</p>
   </ul>
   <h2>4. Programm-Updates der Direktversion</h2>
   <p><strong>Aktueller Stand:</strong> Es ist kein Update-Server konfiguriert. Die App baut daher derzeit keine eigene Update-Verbindung auf; die Update-Prüfung deaktiviert sich selbst, solange die eingetragene Server-Adresse ein Platzhalter ist. Der folgende Absatz beschreibt das Verhalten für den Fall, dass künftig ein Update-Server betrieben wird.</p>
-  <p>Nur direkt verteilte, installierte Produktionsversionen können einen eigenen Update-Dienst verwenden. Entwicklungsversionen, portable Windows-Builds sowie Microsoft-Store- und Steam-Versionen verwenden keinen eigenen Update-Dienst von Skription-Studio. Der eigentliche Update-Installer wird nicht automatisch heruntergeladen; der Download beginnt erst nach ausdrücklichem Klick auf „Jetzt herunterladen&quot;, die Installation erst nach deiner Bestätigung.</p>
+  <p>Nur direkt verteilte, installierte Produktionsversionen können einen eigenen Update-Dienst verwenden. Entwicklungsversionen, portable Windows-Builds sowie Microsoft-Store- und Steam-Versionen verwenden keinen eigenen Update-Dienst von Skription-Studio. Der eigentliche Update-Installer wird nicht automatisch heruntergeladen; der Download beginnt erst nach ausdrücklichem Klick auf „Jetzt herunterladen", die Installation erst nach deiner Bestätigung.</p>
   <p>Für die Verbindung mit einem künftigen Update-Server würden die technisch notwendigen Verbindungsdaten verarbeitet, insbesondere IP-Adresse, Datum und Uhrzeit des Abrufs sowie die angefragte Update-Datei. Buchinhalte, Projekte, Dateipfade deiner Manuskripte und lokale Diagnose-Protokolle werden nicht übertragen.</p>
   <ul>
   <li><strong>Update-Server:</strong> nicht vorhanden. Die App betreibt keine eigene Update-Prüfung; Aktualisierungen werden ausschließlich über die jeweilige Vertriebsplattform (z. B. Microsoft Store, Steam) ausgeliefert.</li>
@@ -101,13 +158,13 @@ E-Mail: db.brunner373@gmail.com</p>
   <p>Wenn du Skription-Studio über den Microsoft Store oder Steam installierst, erfolgen Kaufabwicklung, Download und Programm-Updates über die jeweilige Plattform. Diese Versionen stellen keine eigene Verbindung zu einem Update-Server des Anbieters her.</p>
   <p>Für die Verarbeitung durch die Plattformen gelten deren Datenschutzhinweise:</p>
   <ul>
-  <li>Microsoft: <a href="https://privacy.microsoft.com/de-de/privacystatement" rel="noopener">Microsoft-Datenschutzerklärung</a></li>
-  <li>Steam/Valve: <a href="https://store.steampowered.com/privacy_agreement/german/" rel="noopener">Valve-Datenschutzerklärung</a></li>
+  <li>Microsoft: <a href="https://privacy.microsoft.com/de-de/privacystatement">Microsoft-Datenschutzerklärung</a></li>
+  <li>Steam/Valve: <a href="https://store.steampowered.com/privacy_agreement/german/">Valve-Datenschutzerklärung</a></li>
   </ul>
   <h2>6. Feedback- und Absturzberichte</h2>
-  <p>Skription-Studio enthält eine Feedback-Funktion („Feedback&quot; in der oberen Leiste, Dialog „Feedback &amp; Versionen&quot;), mit der du Fehler und Funktionswünsche melden kannst. Die Übertragung erfolgt verschlüsselt per HTTPS an den Server von skription-studio.de; dort wird der Bericht gespeichert und als E-Mail an den Anbieter weitergeleitet (Details in Abschnitt 6.4).</p>
+  <p>Skription-Studio enthält eine Feedback-Funktion („Feedback" in der oberen Leiste, Dialog „Feedback &amp; Versionen"), mit der du Fehler und Funktionswünsche melden kannst. Die Übertragung erfolgt verschlüsselt per HTTPS an den Server von skription-studio.de; dort wird der Bericht gespeichert und als E-Mail an den Anbieter weitergeleitet (Details in Abschnitt 6.4).</p>
   <h3>6.1 Von dir ausgelöste Feedback-Berichte</h3>
-  <p>Ein Feedback-Bericht wird nur erzeugt, wenn du im Feedback-Dialog ausdrücklich auf „Bericht absenden&quot; klickst. Er enthält ausschließlich:</p>
+  <p>Ein Feedback-Bericht wird nur erzeugt, wenn du im Feedback-Dialog ausdrücklich auf „Bericht absenden" klickst. Er enthält ausschließlich:</p>
   <ul>
   <li>die von dir gewählte Kategorie (Fehler/Feedback oder Feature-Wunsch),</li>
   <li>den von dir eingetragenen Titel und die Beschreibung,</li>
@@ -120,22 +177,22 @@ E-Mail: db.brunner373@gmail.com</p>
   <p>Kann ein von dir abgesendeter Feedback-Bericht nicht übertragen werden (kein Endpunkt konfiguriert oder keine Verbindung), bleibt er lokal gespeichert und wird beim nächsten Programmstart automatisch erneut übertragen, sobald ein Endpunkt erreichbar ist. Da du den Bericht ausdrücklich abgesendet hast, liegt deine Einwilligung für diesen Bericht bereits vor. Du kannst die Nachsendung verhindern, indem du die betreffende Datei im Ordner <code>crash_reports</code> löschst.</p>
   <h3>6.3 Absturzberichte – niemals automatische Übertragung</h3>
   <p>Bei einem unbehandelten Programmfehler schreibt Skription-Studio automatisch einen lokalen Absturzbericht in den Ordner <code>crash_reports</code>. Er enthält die Fehlermeldung, den technischen Ablauf des Fehlers (Stacktrace), die Systeminformationen aus Abschnitt 6.1 sowie die letzten Zeilen des lokalen Diagnose-Protokolls, wobei Pfadangaben zum Benutzerordner maskiert werden.</p>
-  <p><strong>Absturzberichte werden niemals automatisch übertragen</strong> – weder sofort noch beim Programmstart. Eine Übertragung erfolgt ausschließlich, wenn du im Feedback-Dialog ausdrücklich auf „Absturzberichte übermitteln&quot; klickst. Beim Programmstart weist dich die App einmalig darauf hin, falls unübermittelte Absturzberichte vorliegen. Du kannst die Dateien stattdessen jederzeit selbst im Ordner <code>crash_reports</code> einsehen oder löschen.</p>
+  <p><strong>Absturzberichte werden niemals automatisch übertragen</strong> – weder sofort noch beim Programmstart. Eine Übertragung erfolgt ausschließlich, wenn du im Feedback-Dialog ausdrücklich auf „Absturzberichte übermitteln" klickst. Beim Programmstart weist dich die App einmalig darauf hin, falls unübermittelte Absturzberichte vorliegen. Du kannst die Dateien stattdessen jederzeit selbst im Ordner <code>crash_reports</code> einsehen oder löschen.</p>
   <h3>6.4 Übertragungsweg und Empfänger</h3>
   <p>Berichte werden per HTTPS an den Endpunkt <code>https://skription-studio.de/api/feedback</code> übertragen:</p>
   <ul>
   <li><strong>Empfangsserver:</strong> skription-studio.de, gehostet bei der Hetzner Online GmbH in Deutschland (EU). Der Bericht wird dort in einer Datenbank gespeichert, damit nichts verloren geht. Deine IP-Adresse wird zur Missbrauchsbegrenzung (Begrenzung der Sendehäufigkeit) ausschließlich als nicht rückrechenbarer Hashwert verarbeitet.</li>
   <li><strong>E-Mail-Weiterleitung:</strong> Brevo (Sendinblue GmbH, Deutschland/EU) als SMTP-Zustelldienst. Auf dem E-Mail-Weg wird der Bericht zusätzlich an den Anbieter zugestellt.</li>
-  <li><strong>Empfänger der Berichte:</strong> der Verantwortliche (db.brunner373@gmail.com, E-Mail-Dienstleister: Google Ireland Limited bzw. Google LLC, USA)</li>
+  <li><strong>Empfänger der Berichte:</strong> der Verantwortliche (skription-studio@outlook.de, E-Mail-Dienstleister: Microsoft Corporation / Microsoft Ireland Operations Limited)</li>
   </ul>
-  <p>Empfangsserver und E-Mail-Weiterleitung befinden sich in der EU. Lediglich beim Empfänger-Postfach (Gmail) kann eine Übertragung in die USA vorliegen; sie erfolgt auf Grundlage des EU-US Data Privacy Framework.</p>
+  <p>Empfangsserver und E-Mail-Weiterleitung befinden sich in der EU. Beim Empfänger-Postfach (Outlook) kann eine Übertragung in die USA vorliegen; sie erfolgt auf Grundlage des EU-US Data Privacy Framework.</p>
   <ul>
   <li><strong>Zweck:</strong> Fehleranalyse, Verbesserung der Software, Beantwortung von Rückfragen.</li>
   <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch ausdrückliches Absenden beziehungsweise ausdrücklichen Klick auf die Übermittlung). Die Einwilligung ist freiwillig; die App ist ohne Übermittlung voll nutzbar.</li>
   <li><strong>Speicherdauer:</strong> Berichte werden nach Bearbeitung gelöscht, spätestens nach 12 Monaten, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Lokale Berichtsdateien verbleiben auf deinem Rechner, bis du sie löschst.</li>
   </ul>
   <h2>6a. Freiwillige anonyme Verbesserungs-Statistik (wöchentliches Lernpaket)</h2>
-  <p>In den Einstellungen kannst du freiwillig eine anonyme Verbesserungs-Statistik aktivieren („Anonyme Verbesserungsdaten einmal pro Woche senden&quot;). <strong>Sie ist standardmäßig ausgeschaltet</strong> und wird nur mit deiner ausdrücklichen Einwilligung aktiv.</p>
+  <p>In den Einstellungen kannst du freiwillig eine anonyme Verbesserungs-Statistik aktivieren („Anonyme Verbesserungsdaten einmal pro Woche senden"). <strong>Sie ist standardmäßig ausgeschaltet</strong> und wird nur mit deiner ausdrücklichen Einwilligung aktiv.</p>
   <p>Wenn aktiviert, sendet die App höchstens einmal pro Woche – vollständig still im Hintergrund beim Programmstart und nur bei bestehender Internetverbindung – ein kleines Statistikpaket an denselben Server (skription-studio.de). Es enthält ausschließlich maschinelle Zähler:</p>
   <ul>
   <li><strong>Lektorat-Statistik:</strong> wie oft Korrekturvorschläge bestimmter technischer Kategorien (z. B. Regelstufe) angenommen oder abgelehnt wurden,</li>
@@ -156,7 +213,7 @@ E-Mail: db.brunner373@gmail.com</p>
   <li><strong>Zweck:</strong> Beantwortung deiner Anfrage, Fehleranalyse und technischer Support.</li>
   <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO bei vertragsbezogenen Anfragen, im Übrigen Art. 6 Abs. 1 lit. f DSGVO mit dem berechtigten Interesse an der Beantwortung von Anfragen und Verbesserung der Software.</li>
   <li><strong>Speicherdauer:</strong> bis die Anfrage erledigt ist, darüber hinaus nur bei gesetzlichen Aufbewahrungspflichten oder soweit die Daten zur Durchsetzung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt werden.</li>
-  <li><strong>E-Mail-Dienstleister:</strong> Google Ireland Limited bzw. Google LLC (Gmail); dabei kann eine Übertragung in die USA stattfinden (EU-US Data Privacy Framework).</li>
+  <li><strong>E-Mail-Dienstleister:</strong> Microsoft Corporation / Microsoft Ireland Operations Limited (Outlook); dabei kann eine Übertragung in die USA stattfinden (EU-US Data Privacy Framework).</li>
   </ul>
   <h2>8. Kauf über Verkaufsplattformen</h2>
   <p>Beim Kauf über den Microsoft Store, Steam oder eine andere Verkaufsplattform verarbeitet die jeweilige Plattform Kauf-, Zahlungs- und gegebenenfalls Rechnungsdaten in eigener Verantwortung. Es gelten die Datenschutzhinweise und Vertragsbedingungen der Plattform. Der Anbieter erhält von der Plattform nur die Daten, die für Abrechnung, gesetzliche Pflichten und – soweit jeweils erforderlich – Supportzwecke bereitgestellt werden.</p>
@@ -176,7 +233,7 @@ E-Mail: db.brunner373@gmail.com</p>
   <li><strong>E-Mail-Weiterleitung der Berichte:</strong> Brevo / Sendinblue GmbH (Deutschland/EU)</li>
   <li><strong>Webplattform:</strong> skription-studio.de, gehostet bei Hetzner Online GmbH (Deutschland/EU) — nur bei freiwilliger Verknüpfung, siehe Abschnitt 3b</li>
   <li><strong>Anmeldedienste der Verknüpfung:</strong> Microsoft Corporation beziehungsweise Google Ireland Limited / Google LLC (jeweils nur bei deiner ausdrücklichen Anmeldung; EU-US Data Privacy Framework)</li>
-  <li><strong>E-Mail:</strong> Google Ireland Limited / Google LLC, USA (EU-US Data Privacy Framework)</li>
+  <li><strong>E-Mail:</strong> Microsoft Corporation / Microsoft Ireland Operations Limited, USA (EU-US Data Privacy Framework)</li>
   <li><strong>Update-Hoster:</strong> derzeit nicht vorhanden</li>
   </ul>
   <h2>10. Deine Rechte</h2>
@@ -190,14 +247,18 @@ E-Mail: db.brunner373@gmail.com</p>
   <li>Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO),</li>
   <li>Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO). Bereits lokal gespeicherte Berichtsdateien kannst du zusätzlich jederzeit selbst im Ordner <code>crash_reports</code> löschen.</li>
   </ul>
-  <p>Zur Ausübung deiner Rechte genügt eine formlose Nachricht an: db.brunner373@gmail.com</p>
+  <p>Zur Ausübung deiner Rechte genügt eine formlose Nachricht an: skription-studio@outlook.de</p>
   <h2>11. Beschwerderecht</h2>
   <p>Du hast das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Zuständig ist insbesondere die Aufsichtsbehörde deines gewöhnlichen Aufenthaltsorts, deines Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes.</p>
   <h2>12. Diese Website</h2>
   <p>Diese Datenschutzerklärung wird als statische Seite über GitHub Pages bereitgestellt, einem Dienst der GitHub, Inc. (USA, EU-US Data Privacy Framework). Die Seite selbst verwendet keine Cookies, kein Tracking, keine Analyse-Werkzeuge, keine externen Schriftarten und keine eingebetteten Inhalte von Drittanbietern.</p>
-  <p>Beim reinen Abruf dieser Seite verarbeitet GitHub als technischer Hoster die Verbindungsdaten (insbesondere deine IP-Adresse) in Server-Protokollen, um die Seite auszuliefern und Missbrauch abzuwehren. Details dazu stehen in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+  <p>Beim reinen Abruf dieser Seite verarbeitet GitHub als technischer Hoster die Verbindungsdaten (insbesondere deine IP-Adresse) in Server-Protokollen, um die Seite auszuliefern und Missbrauch abzuwehren. Details dazu stehen in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
   <hr>
   <p><strong>Hinweis:</strong> Diese Datenschutzerklärung wurde anhand des tatsächlich implementierten Programmverhaltens der aktuellen Programmversion erstellt. Sie ersetzt keine Rechtsberatung.</p>
+
 </main>
+<footer style="max-width:46rem;margin:2.5rem auto 0;padding-top:1rem;border-top:1px solid var(--border);color:var(--muted);font-size:.85rem">
+  <p>Skription-Studio – Offline-Schreibsoftware · Verantwortlicher: Daniel Brunner, Wasungen · <a href="mailto:skription-studio@outlook.de">skription-studio@outlook.de</a></p>
+</footer>
 </body>
 </html>
