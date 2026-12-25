@@ -1,11 +1,6 @@
 # Datenschutzerklärung für Skription-Studio
 
-Stand: 21. Dezember 2026
-
-> Diese Datei ist die Markdown-Quellfassung der öffentlichen Datenschutzerklärung.
-> Die veröffentlichte Fassung ist `index.html` im selben Ordner (statisch, ohne Tracker).
-> Inhaltlich abgeleitet aus der mit der App ausgelieferten `datenschutz.md` (Stand 21. Dezember 2026), ergänzt um Abschnitt 12 (diese Website).
-> Bei Änderungen am Datenschutzverhalten der App müssen alle Dokumente gemeinsam aktualisiert werden.
+Stand: 25. Dezember 2026
 
 ## 1. Verantwortlicher
 
@@ -15,11 +10,11 @@ Daniel Brunner
 Caspar-Neumann-Straße 4B  
 98634 Wasungen  
 Deutschland  
-E-Mail: db.brunner373@gmail.com
+E-Mail: skription-studio@outlook.de
 
 ## 2. Grundsatz: lokale Speicherung
 
-Skription-Studio ist eine Offline-Schreibsoftware. Es gibt kein erforderliches Benutzerkonto, keine eigene Cloud, keine Werbung und keine Analyse-, Tracking- oder Telemetriefunktion. Die App funktioniert vollständig ohne Konto; eine freiwillige Verknüpfung mit der Webplattform skription-studio.de ist möglich, aber niemals Voraussetzung (siehe Abschnitt 3b).
+Skription-Studio ist eine Offline-Schreibsoftware. Es gibt kein erforderliches Benutzerkonto, keine eigene Cloud, keine Werbung und grundsätzlich keine Analyse-, Tracking- oder Telemetriefunktion. Einzige Ausnahmen sind die freiwillige, standardmäßig ausgeschaltete Verbesserungs-Statistik (Abschnitt 6a) sowie die ausschließlich auf deine ausdrückliche Aktion hin erfolgende Übermittlung von Feedback- und Absturzberichten (Abschnitt 6). Die App funktioniert vollständig ohne Konto; eine freiwillige Verknüpfung mit der Webplattform skription-studio.de ist möglich, aber niemals Voraussetzung (siehe Abschnitt 3b).
 
 Deine Manuskripte und Notizen werden nicht an den Anbieter übertragen. Die Rechtschreibprüfung arbeitet vollständig lokal mit einem mitgelieferten Offline-Wörterbuch; es werden keine Texte zur Rechtschreibprüfung übertragen und keine Wörterbuchdateien aus dem Internet nachgeladen (externe Wörterbuch-Downloads sind in der App technisch blockiert).
 
@@ -116,9 +111,9 @@ Berichte werden per HTTPS an den Endpunkt `https://skription-studio.de/api/feedb
 
 - **Empfangsserver:** skription-studio.de, gehostet bei der Hetzner Online GmbH in Deutschland (EU). Der Bericht wird dort in einer Datenbank gespeichert, damit nichts verloren geht. Deine IP-Adresse wird zur Missbrauchsbegrenzung (Begrenzung der Sendehäufigkeit) ausschließlich als nicht rückrechenbarer Hashwert verarbeitet.
 - **E-Mail-Weiterleitung:** Brevo (Sendinblue GmbH, Deutschland/EU) als SMTP-Zustelldienst. Auf dem E-Mail-Weg wird der Bericht zusätzlich an den Anbieter zugestellt.
-- **Empfänger der Berichte:** der Verantwortliche (db.brunner373@gmail.com, E-Mail-Dienstleister: Google Ireland Limited bzw. Google LLC, USA)
+- **Empfänger der Berichte:** der Verantwortliche (skription-studio@outlook.de, E-Mail-Dienstleister: Microsoft Corporation / Microsoft Ireland Operations Limited)
 
-Empfangsserver und E-Mail-Weiterleitung befinden sich in der EU. Lediglich beim Empfänger-Postfach (Gmail) kann eine Übertragung in die USA vorliegen; sie erfolgt auf Grundlage des EU-US Data Privacy Framework.
+Empfangsserver und E-Mail-Weiterleitung befinden sich in der EU. Beim Empfänger-Postfach (Outlook) kann eine Übertragung in die USA vorliegen; sie erfolgt auf Grundlage des EU-US Data Privacy Framework.
 
 - **Zweck:** Fehleranalyse, Verbesserung der Software, Beantwortung von Rückfragen.
 - **Rechtsgrundlage:** Art. 6 Abs. 1 lit. a DSGVO (Einwilligung durch ausdrückliches Absenden beziehungsweise ausdrücklichen Klick auf die Übermittlung). Die Einwilligung ist freiwillig; die App ist ohne Übermittlung voll nutzbar.
@@ -149,7 +144,7 @@ Wenn du den Anbieter per E-Mail kontaktierst, verarbeitet der Anbieter die von d
 - **Zweck:** Beantwortung deiner Anfrage, Fehleranalyse und technischer Support.
 - **Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO bei vertragsbezogenen Anfragen, im Übrigen Art. 6 Abs. 1 lit. f DSGVO mit dem berechtigten Interesse an der Beantwortung von Anfragen und Verbesserung der Software.
 - **Speicherdauer:** bis die Anfrage erledigt ist, darüber hinaus nur bei gesetzlichen Aufbewahrungspflichten oder soweit die Daten zur Durchsetzung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt werden.
-- **E-Mail-Dienstleister:** Google Ireland Limited bzw. Google LLC (Gmail); dabei kann eine Übertragung in die USA stattfinden (EU-US Data Privacy Framework).
+- **E-Mail-Dienstleister:** Microsoft Corporation / Microsoft Ireland Operations Limited (Outlook); dabei kann eine Übertragung in die USA stattfinden (EU-US Data Privacy Framework).
 
 ## 8. Kauf über Verkaufsplattformen
 
@@ -172,7 +167,7 @@ Die eingesetzten Dienstleister sind:
 - **E-Mail-Weiterleitung der Berichte:** Brevo / Sendinblue GmbH (Deutschland/EU)
 - **Webplattform:** skription-studio.de, gehostet bei Hetzner Online GmbH (Deutschland/EU) — nur bei freiwilliger Verknüpfung, siehe Abschnitt 3b
 - **Anmeldedienste der Verknüpfung:** Microsoft Corporation beziehungsweise Google Ireland Limited / Google LLC (jeweils nur bei deiner ausdrücklichen Anmeldung; EU-US Data Privacy Framework)
-- **E-Mail:** Google Ireland Limited / Google LLC, USA (EU-US Data Privacy Framework)
+- **E-Mail:** Microsoft Corporation / Microsoft Ireland Operations Limited, USA (EU-US Data Privacy Framework)
 - **Update-Hoster:** derzeit nicht vorhanden
 
 ## 10. Deine Rechte
@@ -187,7 +182,7 @@ Du hast nach Maßgabe der gesetzlichen Voraussetzungen insbesondere das Recht au
 - Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO),
 - Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO). Bereits lokal gespeicherte Berichtsdateien kannst du zusätzlich jederzeit selbst im Ordner `crash_reports` löschen.
 
-Zur Ausübung deiner Rechte genügt eine formlose Nachricht an: db.brunner373@gmail.com
+Zur Ausübung deiner Rechte genügt eine formlose Nachricht an: skription-studio@outlook.de
 
 ## 11. Beschwerderecht
 
